@@ -1,0 +1,287 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*Menú de inicio*/
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #07112c; /**/
+}
+
+li{
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change the link color to #111 (black) on hover */
+.pri li a:hover {
+  background-color: #2a74bd;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; 
+    color: #ffffff;
+}
+
+/*Botón promoción*/
+.promocion{
+  border: 2px solid black;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+}
+
+
+.form-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.email-input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex-grow: 1;
+}
+
+.active{
+  background-color: #07112c; 
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.submit-button {
+  background-color: #38b2ac; 
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/*Primera parte de la plataforma*/
+.container{
+  float: right;
+  padding: 100px;
+  display: flex;
+  width: 800px; 
+  height: 400px; 
+  background-color: #07112c;
+}
+
+.caja{
+  float: left;
+  width: 47%;
+  padding: 50px;
+  height: 484px;
+  display: block;
+  flex: 1;
+}
+
+/*Imagen 1 de guitarra*/
+.imag{
+  display: block;
+  max-width:121%; 
+  height: auto;   
+  object-fit: cover;  
+  margin-top: -30px; 
+}
+
+/*Secciones*/
+.one{
+  margin-bottom: 100px;
+  padding-bottom: 452px;
+  margin-top: -36px;
+  background-color: #07112c;
+  color: white;
+}
+
+.two{
+  margin-top: -91px;
+}
+
+.til-dos{
+  text-align: center;
+}
+
+/*Tarjetas del Boostrap*/
+.row.row-cols-1.row-cols-md-3.g-4 {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(-1 * var(--bs-gutter-y));
+    margin-right: calc(4.5 * var(--bs-gutter-x));
+    margin-left: calc(4.5 * var(--bs-gutter-x));
+}
+
+.third{
+  margin-bottom: 100px;
+  padding-bottom: 517px;
+  margin-top: 60px;
+  background-color: #07112c;
+  color: white;
+}
+
+
+.musico{
+  display: block;
+  max-width: 158%;
+  height: auto;
+  object-fit: cover;
+  margin-top: -128px;
+  margin-left: -127px;
+}
+
+.caja-t{
+  float: left;
+  width: 50%;
+  padding: 128px;
+  height: 484px;
+  display: block;
+}
+
+.img-tar{
+  border-radius: 50%;
+  width: 10%;
+  height: 10%;
+  float: left;
+  margin-right: 14px;
+}
+
+.text-body-secondary{
+  margin-left: 52px;
+}
+
+.card-footer{
+float: right;
+}
+
+/*Botón 2*/
+.boton-personalizado {
+  display: inline-flex; /* Permite que el contenido (texto e icono) estén en la misma línea y se alineen */
+  align-items: center; /* Centra verticalmente el texto y el icono */
+  justify-content: center; /* Centra horizontalmente el contenido si hay espacio extra */
+  padding: 12px 20px; /* Espaciado interno del botón (arriba/abajo, izquierda/derecha) */
+  background-color: #f7f7f7; /* Color de fondo del botón (un gris claro) */
+  color: #333333; /* Color del texto (un gris oscuro) */
+  font-family: sans-serif; /* Fuente similar a la de la imagen */
+  font-size: 16px; /* Tamaño de la fuente */
+  font-weight: 500; /* Grosor de la fuente (semi-bold) */
+  text-decoration: none; /* Quita el subrayado predeterminado de los enlaces */
+  border: none; /* Quita el borde predeterminado */
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Una sombra suave para darle profundidad */
+  cursor: pointer; /* Cambia el cursor a una mano cuando pasas por encima */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Transición suave al interactuar */
+}
+
+.boton-personalizado:hover {
+  background-color: #e0e0e0; /* Un gris ligeramente más oscuro al pasar el mouse */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Sombra un poco más pronunciada al pasar el mouse */
+}
+
+.icono-externo {
+  margin-left: 8px; /* Espacio entre el texto y el icono */
+  font-size: 14px; /* Tamaño del icono, puede ser un poco más pequeño que el texto */
+  line-height: 1; /* Asegura que el icono no afecte la altura de la línea del texto */
+}
+
+
+/*Menu final*/
+.footer{
+  background-color: rgb(255, 255, 255);
+  color: rgb(136, 135, 135);
+}
+
+.icons ol{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: white;
+}
+.icons li{
+  color: gray;
+  list-style-type: none;
+}
+.icons li a{
+  display: block;
+  color: rgb(120, 116, 116);
+  text-align: center;
+  padding: 14px 16px;
+  list-style-type: none;
+}
+
+.icons li a:hover {
+  background-color: #a1a1a1;
+}
+
+
+/*Lista final del footer*/
+.ol-fin {
+  display: grid;
+  margin-left: 49px;
+}
+
+.til-fot{
+  margin-bottom: -18px;
+}
+
+.bloques{
+  display: inline-block;
+  margin-left: 74px;
+  margin-right: 16px;
+}
+
+.block{
+  display: block;
+  margin-bottom: -27px;
+  margin-top: 10px;
+}
+
+.ref{
+  color: gray;
+  display: block;
+  margin-bottom: -7px;
+  margin-top: 10px;
+  text-align: left;
+  margin-left: -15px;
+}
+
+.ref:hover{
+  color: rgb(0, 0, 0);
+  text-decoration: underline;
+}
+
+.copyright{
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+.line{
+  width: 50%; 
+  margin: 0 auto; 
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
